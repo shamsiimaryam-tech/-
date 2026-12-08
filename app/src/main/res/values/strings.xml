@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">قرص‌یار</string>
+
+    <!-- Navigation & Main Tabs -->
+    <string name="nav_today">امروز</string>
+    <string name="nav_medications">قرص‌ها</string>
+    <string name="nav_history">گزارش</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Home / Today Screen -->
+    <string name="home_subtitle">برنامه هوشمند یادآور دارو</string>
+    <string name="today_progress_title">پیشرفت امروز</string>
+    <string name="today_progress_summary">%1$d از %2$d دوز مصرف شده</string>
+    <string name="today_all_done">عالی! همه قرص‌های امروز را مصرف کردید</string>
+    <string name="next_dose_label">نوبت بعدی</string>
+    <string name="no_upcoming_dose">برای امروز نوبت دیگری باقی نمانده</string>
+    <string name="today_schedule_header">برنامه زمانی امروز</string>
+    <string name="empty_schedule_title">هنوز قرصی ثبت نشده است</string>
+    <string name="empty_schedule_body">برای تنظیم زمان مصرف و انتخاب شکل و رنگ قرص، دکمه افزودن را لمس کنید.</string>
+    <string name="add_pill_cta">افزودن قرص جدید</string>
+    <string name="status_taken">مصرف شد</string>
+    <string name="status_skipped">رد شد</string>
+    <string name="status_pending">در انتظار</string>
+    <string name="action_mark_taken">ثبت مصرف</string>
+    <string name="action_undo">بازگردانی</string>
+    <string name="action_test_alarm">آزمایش زنگ</string>
+
+    <!-- Permissions Banners -->
+    <string name="notif_permission_title">اجازه اعلان و زنگ یادآور</string>
+    <string name="notif_permission_desc">برای به‌صدا درآمدن زنگ و نمایش یادآور در زمان مصرف قرص، دسترسی اعلان را فعال کنید.</string>
+    <string name="notif_permission_button">فعال‌سازی اعلان</string>
+    <string name="exact_alarm_title">تنظیم زنگ دقیق</string>
+    <string name="exact_alarm_desc">برای به صدا درآمدن زنگ دقیقاً سر ساعت، دسترسی زمان‌بندی دقیق را مجاز کنید.</string>
+    <string name="exact_alarm_button">تنظیمات دسترسی</string>
+
+    <!-- Medications List -->
+    <string name="meds_screen_title">قرص‌های من</string>
+    <string name="meds_count_label">%1$d قرص ثبت شده</string>
+    <string name="alarm_active">زنگ فعال</string>
+    <string name="alarm_paused">زنگ غیرفعال</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_delete">حذف</string>
+    <string name="every_day">هر روز</string>
+
+    <!-- Add / Edit Pill Screen -->
+    <string name="editor_title_add">افزودن قرص</string>
+    <string name="editor_title_edit">ویرایش قرص</string>
+    <string name="field_pill_name">نام قرص یا مکمل</string>
+    <string name="hint_pill_name">مثلاً ویتامین D3، امگا ۳</string>
+    <string name="field_dosage">مقدار مصرف (دوز)</string>
+    <string name="hint_dosage">مثلاً ۱ عدد، ۵۰۰ میلی‌گرم</string>
+    <string name="field_instructions">توضیحات مصرف</string>
+    <string name="hint_instructions">مثلاً بعد از صبحانه، با یک لیوان آب</string>
+    <string name="section_time">ساعت زنگ و مصرف</string>
+    <string name="section_repeat_days">روزهای تکرار</string>
+    <string name="section_pill_shape">شکل قرص</string>
+    <string name="section_pill_pattern">طرح سطح قرص</string>
+    <string name="section_pill_color">رنگ و جلوه شیشه‌ای</string>
+    <string name="section_alarm_options">تنظیمات زنگ</string>
+    <string name="option_vibrate">لرزش همزمان با زنگ</string>
+    <string name="action_save_pill">ذخیره و تنظیم زنگ</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="error_empty_name">لطفاً نام قرص را وارد کنید</string>
+
+    <!-- Pill Shapes -->
+    <string name="shape_capsule">کپسول</string>
+    <string name="shape_round">گرد</string>
+    <string name="shape_oval">بیضی</string>
+    <string name="shape_softgel">ژله‌ای</string>
+    <string name="shape_diamond">لوزی</string>
+    <string name="shape_hexagon">شش‌ضلعی</string>
+    <string name="shape_heart">قلبی</string>
+    <string name="shape_drop">قطره‌ای</string>
+
+    <!-- Pill Patterns -->
+    <string name="pattern_glossy">براق شفاف</string>
+    <string name="pattern_split">خط‌دار وسط</string>
+    <string name="pattern_two_tone">دو رنگ</string>
+    <string name="pattern_speckled">دانه‌دار</string>
+
+    <!-- Days of Week (Persian) -->
+    <string name="day_sat_short">ش</string>
+    <string name="day_sun_short">ی</string>
+    <string name="day_mon_short">د</string>
+    <string name="day_tue_short">س</string>
+    <string name="day_wed_short">چ</string>
+    <string name="day_thu_short">پ</string>
+    <string name="day_fri_short">ج</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">گزارش مصرف</string>
+    <string name="history_adherence_label">نرخ پایبندی</string>
+    <string name="history_empty">هنوز سابقه‌ای ثبت نشده است</string>
+    <string name="history_empty_desc">پس از ثبت مصرف یا رد کردن هر نوبت، تاریخچه کامل اینجا نمایش داده می‌شود.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">تنظیمات زنگ</string>
+    <string name="settings_sound_title">پخش صدای زنگ</string>
+    <string name="settings_sound_desc">پخش ملودی زنگ دستگاه هنگام زمان مصرف قرص</string>
+    <string name="settings_vibrate_title">لرزش هشدار</string>
+    <string name="settings_vibrate_desc">ایجاد لرزش ریتمیک هنگام به صدا درآمدن زنگ</string>
+    <string name="settings_snooze_title">مدت تعویق (Snooze)</string>
+    <string name="settings_snooze_minutes">%1$d دقیقه</string>
+    <string name="settings_preview_ring">پخش آزمایشی صفحه زنگ</string>
+    <string name="settings_preview_ring_desc">نمایش و آزمایش کامل زنگ و اعلان قرص‌یار</string>
+
+    <!-- Alarm Ringing Screen & Notification -->
+    <string name="alarm_ringing_badge">زمان مصرف دارو</string>
+    <string name="alarm_take_now">قرص را خوردم</string>
+    <string name="alarm_snooze">تعویق %1$d دقیقه‌ای</string>
+    <string name="alarm_skip">رد کردن این نوبت</string>
+    <string name="alarm_channel_name">زنگ یادآور قرص</string>
+    <string name="alarm_channel_desc">هشدار صوتی و تمام‌صفحه هنگام فرارسیدن زمان مصرف دارو</string>
+    <string name="alarm_notif_title">زمان مصرف %1$s</string>
+    <string name="alarm_notif_body">دوز: %1$s • برای ثبت مصرف لمس کنید</string>
+
+    <!-- Common -->
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_add_pill">افزودن قرص</string>
+    <string name="cd_pill_preview">پیش‌نمایش شکل قرص</string>
+</resources>

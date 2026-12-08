@@ -1,0 +1,6 @@
+{
+  "name": "قرص‌یار",
+  "description": "برنامه مینیمال لیکویید گلس برای یادآوری و زنگ زمان مصرف قرص‌ها با طرح‌ها و شکل‌های مختلف قرص",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
